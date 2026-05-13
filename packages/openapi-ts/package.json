@@ -1,6 +1,6 @@
 {
-  "name": "@hey-api/openapi-ts",
-  "version": "0.97.1",
+  "name": "@uoyo/openapi-ts",
+  "version": "0.97.1-uoyo.0",
   "description": "🌀 OpenAPI to TypeScript codegen. Production-ready SDKs, Zod schemas, TanStack Query hooks, and 20+ plugins. Used by Vercel, OpenCode, and PayPal.",
   "keywords": [
     "angular",
@@ -60,6 +60,9 @@
       "import": "./dist/internal.mjs"
     },
     "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
   },
   "scripts": {
     "build": "tsdown",
